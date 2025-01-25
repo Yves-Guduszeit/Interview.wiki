@@ -24,3 +24,12 @@
 * Storing images with EBS
 * Add EC2 instances into multi Availability Zones
 * Storing images with EFS connected to ENI on instances
+
+# Typical architecture: Web App 3-tier
+
+![image](https://github.com/user-attachments/assets/849d4deb-4890-40be-8f18-f9583625d8bc)
+
+# Elastic Beanstalk
+
+* Managed service that deploys and scales applications easily
+* Web Server Tier vs Worker Tier
