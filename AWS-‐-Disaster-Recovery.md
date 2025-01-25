@@ -1,13 +1,11 @@
 Disaster recovery (DR) on AWS involves designing systems, policies, and procedures to minimize downtime and data loss in the event of a disaster. AWS provides a range of services and features to facilitate disaster recovery. Here’s a detailed guide:
 
-1. Define Your Recovery Objectives
+# Define Your Recovery Objectives
 Recovery Time Objective (RTO): How quickly must systems be restored?
 Recovery Point Objective (RPO): What is the maximum acceptable data loss?
 These metrics influence the design of your DR strategy, balancing cost and performance.
 
-***
-
-2. Choose a Disaster Recovery Strategy
+# Choose a Disaster Recovery Strategy
 AWS supports four primary DR strategies, each with increasing complexity and cost but lower RTO and RPO:
 
 * Backup and Restore
@@ -25,9 +23,7 @@ During a disaster, scale up the warm standby environment to handle full producti
 Fully redundant environments run simultaneously in multiple AWS Regions.
 Traffic routing between sites is managed with AWS Route 53 or similar DNS solutions.
 
-***
-
-3. Utilize AWS Services for DR
+# Utilize AWS Services for DR
 AWS offers several services to implement and enhance DR strategies:
 
 Storage and Backup:
@@ -52,24 +48,18 @@ AWS CloudFormation: Automate infrastructure deployment.
 AWS Elastic Disaster Recovery (DRS): Continuous replication and fast recovery for servers.
 AWS Lambda: Trigger automated recovery workflows.
 
-***
-
-4. Implement Cross-Region and Cross-AZ Replication
+# Implement Cross-Region and Cross-AZ Replication
 Deploy resources across multiple Availability Zones (AZs) within a Region for high availability.
 Use multi-region replication to prepare for region-level failures:
 Amazon S3 Cross-Region Replication (CRR)
 Amazon DynamoDB Global Tables
 Amazon RDS Read Replicas
 
-***
-
-5. Test Your DR Plan Regularly
+# Test Your DR Plan Regularly
 Perform regular DR drills using tools like AWS Fault Injection Simulator.
 Test backups, recovery processes, and failover configurations to ensure they meet your RTO and RPO.
 
-***
-
-6. Monitor and Optimize
+# Monitor and Optimize
 Use Amazon CloudWatch to monitor infrastructure.
 Set up alarms and notifications for failover events or anomalies.
 Continuously optimize your DR plan based on evolving business needs.
@@ -83,7 +73,5 @@ Choose cost-effective storage options (e.g., S3 Glacier for archives).
 Leverage spot instances for warm standby setups.
 Automate scaling to minimize resource usage during normal operation.
 
-***
-
-Final Thoughts
+# Final Thoughts
 Disaster recovery on AWS is highly customizable and scalable. By leveraging AWS’s global infrastructure and services, you can build resilient systems tailored to your organization’s needs and budget.
