@@ -1,25 +1,28 @@
 Disaster recovery (DR) on AWS involves designing systems, policies, and procedures to minimize downtime and data loss in the event of a disaster. AWS provides a range of services and features to facilitate disaster recovery. Here’s a detailed guide:
 
 # Define Your Recovery Objectives
-Recovery Time Objective (RTO): How quickly must systems be restored?
-Recovery Point Objective (RPO): What is the maximum acceptable data loss?
-These metrics influence the design of your DR strategy, balancing cost and performance.
+* Recovery Time Objective (RTO): How quickly must systems be restored?
+* Recovery Point Objective (RPO): What is the maximum acceptable data loss?
+* These metrics influence the design of your DR strategy, balancing cost and performance.
 
 # Choose a Disaster Recovery Strategy
-AWS supports four primary DR strategies, each with increasing complexity and cost but lower RTO and RPO:
+* AWS supports four primary DR strategies, each with increasing complexity and cost but lower RTO and RPO:
 
-* Backup and Restore
+## Backup and Restore
 Suitable for non-critical workloads.
 Regularly back up data to Amazon S3, Amazon S3 Glacier, or AWS Backup.
 Restore data and systems manually during a disaster.
-* Pilot Light
+
+## Pilot Light
 Keep a minimal version of the system running in AWS.
 Critical components (e.g., database) are always live, while other services are brought up as needed.
 Automate scaling and deployment using AWS CloudFormation or AWS Elastic Beanstalk.
-* Warm Standby
+
+## Warm Standby
 A scaled-down, fully functional replica of your production environment runs on AWS.
 During a disaster, scale up the warm standby environment to handle full production load.
-* Multi-Site (Active-Active)
+
+## Multi-Site (Active-Active)
 Fully redundant environments run simultaneously in multiple AWS Regions.
 Traffic routing between sites is managed with AWS Route 53 or similar DNS solutions.
 
