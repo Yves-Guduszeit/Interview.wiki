@@ -1,4 +1,4 @@
-# WhatIsTheTime.Com
+# Stateless Web App: WhatIsTheTime.com
 
 * Public EC2 instance + Elastic IP
 * Scaling vertically
@@ -8,4 +8,11 @@
 * Add Auto Scaling Group
 * Deploy on multiple Availability Zones
 * Use Reserved Capacity
-* 
+
+# Stateful Web App: MyClothes.com
+
+* Introduce Stickiness (Session Affinity)
+* Introduce User Cookies
+* Introduce Server Session (ElastiCache or Amazon DynamoDB)
+* Storing User Data in a database (Amazon RDS)
+* Scaling Reads (Read Replicas)
