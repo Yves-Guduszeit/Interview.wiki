@@ -16,3 +16,11 @@
 * Introduce Server Session (ElastiCache or Amazon DynamoDB)
 * Storing User Data in a database (Amazon RDS)
 * Scaling Reads (Read Replicas)
+
+# Stateful Web App: MyWordPress.com
+
+* RDS Multi AZ
+* Aurora MySQL - Multi AZ - Read Replicas
+* Storing images with EBS
+* Add EC2 instances into multi Availability Zones
+* Storing images with EFS connected to ENI on instances
