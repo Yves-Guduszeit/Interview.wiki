@@ -5,3 +5,4 @@
 - [Serverless](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-Serverless)
 - [Serverless Architectures](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-Serverless-Architectures)
 - [Temporary infrastructure](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-Temporary-infrastructure)
+- [Caching Strategies](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-Caching-Strategies)
