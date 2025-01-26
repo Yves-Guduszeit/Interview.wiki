@@ -9,4 +9,4 @@
 ## Technical
 
 - [AWS](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS)
-- [GitLab](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-GitLab)
+- [DevOps Engineer](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-DevOps-Engineer)
