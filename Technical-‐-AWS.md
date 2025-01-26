@@ -3,6 +3,6 @@
 - [Deployment](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-Deployment)
 - [Disaster Recovery](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-Disaster-Recovery)
 - [Serverless](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-Serverless)
-- [Serverless Architectures](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-Serverless-Architectures)
+- [Some Serverless Architectures](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-Some-Serverless-Architectures)
 - [Temporary infrastructure](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-Temporary-infrastructure)
 - [Caching Strategies](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-Caching-Strategies)
