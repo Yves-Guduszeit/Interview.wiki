@@ -15,3 +15,4 @@
 - [Ansible](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-Ansible)
 - [Kubernetes](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-Kubernetes)
 - [Linux](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-Linux)
+- [CNCF](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-CNCF)
