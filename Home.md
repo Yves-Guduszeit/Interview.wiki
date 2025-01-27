@@ -11,4 +11,5 @@
 - [AWS](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS)
 - [DevOps Engineer](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-DevOps-Engineer)
 - [Solution Architect](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-Solution-Architect)
-' [Ansible](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-Ansible)
+- [Terraform](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-Terraform)
+- [Ansible](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-Ansible)
