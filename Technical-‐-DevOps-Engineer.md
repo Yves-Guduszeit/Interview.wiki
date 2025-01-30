@@ -1,5 +1,6 @@
 # Technical
 
+- [Responsabilities](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-DevOps-Engineer-%E2%80%90-Responsabilities)
 - [DevOps Loop](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-DevOps-Engineer-%E2%80%90-DevOps-Loop)
 
 ## GitLab
