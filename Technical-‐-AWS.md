@@ -1,5 +1,6 @@
 # Technical
 
+- [AWS Cloud Architect](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-AWS-Cloud-Architect)
 - [Landing Zone](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-Landing-Zone)
 - [Governance & Compliance](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-Governance-&-Complicance)
 - [IaaS - PaaS - SaaS](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-Iaas-PaaS-SaaS)
