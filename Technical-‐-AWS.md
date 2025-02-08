@@ -1,6 +1,7 @@
 # Technical
 
 - [Landing Zone](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-Landing-Zone)
+- [Governance & Compliance](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-Governance-&-Complicance)
 - [IaaS - PaaS - SaaS](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-Iaas-PaaS-SaaS)
 - [VPC Architecture](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-VPC-Architecture)
 - [Deployment](https://github.com/Yves-Guduszeit/Interview/wiki/Technical-%E2%80%90-AWS-%E2%80%90-Deployment)
